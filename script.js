@@ -30,8 +30,6 @@
   for (const [role, url] of [["researcher", researcherForm], ["host", hostForm]]) {
     if (!url) continue;
     document.querySelectorAll(`[data-form="${role}"]`).forEach((link) => { link.href = url; });
-    const pending = document.querySelector(`[data-pending="${role}"]`);
-    if (pending) pending.hidden = true;
   }
 
   const email = config.contactEmail?.trim();
